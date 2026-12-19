@@ -82,7 +82,7 @@
     <rect x="32" y="62" width="218" height="86" rx="10" fill="#FFFFFF" stroke="#CBE0FA" stroke-width="1.1"/>
     <rect x="32" y="76" width="3.5" height="32" rx="1.75" fill="#0284C7" filter="url(#tele-light-glow)"/>
     <text x="48" y="85" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" font-weight="700" fill="#64748B" letter-spacing="0.9">CONTRIBUTIONS (1Y)</text>
-    <text x="48" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="800" fill="#0F172A">153</text>
+    <text x="48" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="800" fill="#0F172A">154</text>
     <text x="48" y="136" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#475569">44 active days logged</text>
   </g>  <g>
     <rect x="264" y="62" width="218" height="86" rx="10" fill="#FFFFFF" stroke="#CBE0FA" stroke-width="1.1"/>
@@ -110,7 +110,7 @@
   <!-- Builder Tier Gauge -->
   <circle cx="558" cy="105" r="33" fill="none" stroke="#D6E5FA" stroke-width="6.5"/>
   <circle cx="558" cy="105" r="33" fill="none" stroke="url(#tele-light-plasma)" stroke-width="6.5"
-          stroke-linecap="round" stroke-dasharray="126.3 81.1"
+          stroke-linecap="round" stroke-dasharray="126.5 80.9"
           transform="rotate(-90 558 105)" filter="url(#tele-light-glow)"/>
   <text x="558" y="112" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800" fill="#0F172A">B+</text>
 
