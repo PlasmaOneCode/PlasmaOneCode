@@ -1,115 +1,109 @@
-<div align="center">
-
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · plasmaonecode</sub></p>
-<h1>Abiyyu Raihan Putra Wikanto</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>I am a student aspiring to be a better person (and coder too of course!)</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Surabaya</sub></p>
-<p><a href="https://github.com/plasmaonecode">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/180064320?u=ea7bbf0d88b57a23f124708f8598009864fa15f2&amp;v=4" width="180" alt="Abiyyu Raihan Putra Wikanto GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
-
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Java · Jupyter Notebook · TypeScript</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>13 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>145 contributions · 42 active days</p></td>
-</tr>
-</table>
-
-<p><sub>I am a student aspiring to be a better person (and coder too of course!)</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>13</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>145</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+<!-- ===================================================================== -->
+<!-- PLASMA // NEON BLUEPRINT — Auto-Synced GitHub Profile README          -->
+<!-- Assets in ./assets/ are regenerated daily by GitHub Actions           -->
+<!-- ===================================================================== -->
 
 <p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=plasmaonecode"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=plasmaonecode&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F180064320%3Fu%3Dea7bbf0d88b57a23f124708f8598009864fa15f2%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=plasmaonecode&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F180064320%3Fu%3Dea7bbf0d88b57a23f124708f8598009864fa15f2%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Abiyyu Raihan Putra Wikanto GitHub proof metrics" />
-</picture></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-dark.svg" width="100%" alt="Abiyyu Raihan Putra Wikanto — Plasma Neon Blueprint Hero" />
+  </picture>
 </p>
-
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=plasmaonecode&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F180064320%3Fu%3Dea7bbf0d88b57a23f124708f8598009864fa15f2%26v%3D4&repos=plasmaonecode%2FIPSO-GWO_MinMin-CS%2Cplasmaonecode%2FSimulasiACO_WOA%2Cplasmaonecode%2FQuantumML_Cybersecurity%2Cplasmaonecode%2FSimulasiMET&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=plasmaonecode&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F180064320%3Fu%3Dea7bbf0d88b57a23f124708f8598009864fa15f2%26v%3D4&repos=plasmaonecode%2FIPSO-GWO_MinMin-CS%2Cplasmaonecode%2FSimulasiACO_WOA%2Cplasmaonecode%2FQuantumML_Cybersecurity%2Cplasmaonecode%2FSimulasiMET&v=recruiter-projects-1&mode=dark" width="100%" alt="Abiyyu Raihan Putra Wikanto selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/PlasmaOneCode/IPSO-GWO_MinMin-CS">IPSO-GWO_MinMin-CS</a></h3>
-<p>Github Pages tentang Algoritma IPSO-GWO dan Min-min Cuckoo Search untuk tugas mata kuliah Strategi Optimasi Kerja Awan</p>
-<p><sub>HTML · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/PlasmaOneCode/IPSO-GWO_MinMin-CS">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/PlasmaOneCode/SimulasiACO_WOA">SimulasiACO_WOA</a></h3><p>Simulasi Awan pada penerapan algoritma metaheuristik Ant Colony Optimization (ACO) dan Whale Optimization Algorithm (WOA)</p><p><sub>Java · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/PlasmaOneCode/QuantumML_Cybersecurity">QuantumML_Cybersecurity</a></h3><p>Jupyter Notebook with Demonstration of Quantum ML against Cybersecurity Dataset Example</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/PlasmaOneCode/SimulasiMET">SimulasiMET</a></h3><p>Simulasi Cloud Task Scheduling menggunakan algoritma heuristic Minimum Execution Time (MET) pada CloudSim 7.0.1.</p><p><sub>Java · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=plasmaonecode&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F180064320%3Fu%3Dea7bbf0d88b57a23f124708f8598009864fa15f2%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=plasmaonecode&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F180064320%3Fu%3Dea7bbf0d88b57a23f124708f8598009864fa15f2%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Abiyyu Raihan Putra Wikanto technology stack" />
-</picture>
+  <a href="https://www.linkedin.com/in/abiyyu-raihan-putra-wikanto-0a2609323">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0284C7?style=for-the-badge&labelColor=0A192F" alt="LinkedIn" />
+  </a>
+  <a href="https://plasmaonecode.github.io/IPSO-GWO_MinMin-CS/">
+    <img src="https://img.shields.io/badge/Live_Demo-Cloud_Pages-7C3AED?style=for-the-badge&labelColor=0A192F&logo=github&logoColor=E9D5FF" alt="Live Demo — Cloud Optimization Pages" />
+  </a>
+  <a href="https://github.com/PlasmaOneCode?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Repositories-0891B2?style=for-the-badge&labelColor=0A192F&logo=github&logoColor=22D3EE" alt="All Repositories" />
+  </a>
+  <!-- Optional: uncomment and add your email or portfolio link below
+  <a href="mailto:your.email@example.com">
+    <img src="https://img.shields.io/badge/Email-Say_Hello-059669?style=for-the-badge&labelColor=0A192F&logo=gmail&logoColor=34D399" alt="Email" />
+  </a>
+  -->
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>Java</strong><br /><sub>61% of public code</sub></td>
-<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>22% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>7% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>3% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>3% of public code</sub></td>
-</tr>
-</table>
+### `// 01` About & Engineering Focus
 
-<h2>Consistency signal</h2>
+Hi! I'm **Abiyyu** (`@PlasmaOneCode`), a **5th-semester university student** based in **Surabaya, Indonesia**. I enjoy bridging clean, practical full-stack web engineering with algorithmic problem-solving in cloud computing, distributed systems, and applied machine learning.
+
+- **Full-Stack Web Development** — Building modern, responsive web platforms using **TypeScript, React, Next.js, Tailwind CSS, Node.js, and Express**.
+- **Cloud Computing & Optimization** — Designing grey-box hybrid cloud task scheduling solvers, metaheuristic benchmarks (IPSO-GWO, ACO/WOA, CloudSim), and algorithmic simulations.
+- **Data, ML & Systems** — Exploring Big Data pipelines, Quantum Machine Learning for cybersecurity, gRPC microservices, **Docker**, and **Linux** workflows.
+
+---
+
+### `// 02` Featured Builds
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=plasmaonecode&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F180064320%3Fu%3Dea7bbf0d88b57a23f124708f8598009864fa15f2%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=plasmaonecode&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F180064320%3Fu%3Dea7bbf0d88b57a23f124708f8598009864fa15f2%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Abiyyu Raihan Putra Wikanto contribution activity" />
-</picture>
+  <a href="https://github.com/PlasmaOneCode/hybrid-cloud-task-scheduler"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-1-light.svg" /><img src="./assets/project-1-dark.svg" width="49%" alt="hybrid-cloud-task-scheduler" /></picture></a>&nbsp;<a href="https://github.com/PlasmaOneCode/nutriwatch-indonesia-alert"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-2-light.svg" /><img src="./assets/project-2-dark.svg" width="49%" alt="nutriwatch-indonesia-alert" /></picture></a>
 </p>
 
-<hr />
+<p align="center">
+  <a href="https://github.com/PlasmaOneCode/laporan-warga"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-3-light.svg" /><img src="./assets/project-3-dark.svg" width="49%" alt="laporan-warga" /></picture></a>&nbsp;<a href="https://github.com/PlasmaOneCode/QuantumML_Cybersecurity"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-4-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-4-light.svg" /><img src="./assets/project-4-dark.svg" width="49%" alt="QuantumML_Cybersecurity" /></picture></a>
+</p>
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/plasmaonecode">GitHub</a></td>
-</tr>
-</table>
+<details>
+<summary><strong>More notable projects &amp; live experiments</strong> (CloudSim, Big Data Pipeline, gRPC)</summary>
+<br />
 
-<p align="center"><sub>Abiyyu Raihan Putra Wikanto · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=plasmaonecode">GitSkins</a></sub></p>
+| Project | Domain | Summary | Links |
+| :--- | :--- | :--- | :--- |
+| **[IPSO-GWO_MinMin-CS](https://github.com/PlasmaOneCode/IPSO-GWO_MinMin-CS)** | Cloud Optimization | Interactive showcase of IPSO-GWO & Min-Min Cuckoo Search algorithms for cloud workload scheduling | [Live Demo](https://plasmaonecode.github.io/IPSO-GWO_MinMin-CS/) |
+| **[etsbigdata](https://github.com/PlasmaOneCode/etsbigdata)** | Big Data · Python | End-to-end Big Data analytics pipeline processing Indonesian national news streams | [Repo](https://github.com/PlasmaOneCode/etsbigdata) |
+| **[grpc-servicedesk](https://github.com/PlasmaOneCode/grpc-servicedesk)** | Distributed Systems | Service desk architecture powered by gRPC for system integration coursework | [Repo](https://github.com/PlasmaOneCode/grpc-servicedesk) |
+| **[SimulasiACO_WOA](https://github.com/PlasmaOneCode/SimulasiACO_WOA)** | CloudSim · Java | Cloud scheduling simulation comparing Ant Colony Optimization (ACO) and Whale Optimization (WOA) | [Repo](https://github.com/PlasmaOneCode/SimulasiACO_WOA) |
+| **[SimulasiMET](https://github.com/PlasmaOneCode/SimulasiMET)** | CloudSim · Java | Cloud task scheduling using the Minimum Execution Time (MET) heuristic on CloudSim 7.0.1 | [Repo](https://github.com/PlasmaOneCode/SimulasiMET) |
+
+</details>
+
+---
+
+### `// 03` Tech Stack & Toolbox
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,html,css,bash,react,nextjs,tailwind,nodejs,express,sklearn,docker,linux,git,githubactions,vscode&perline=9&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,html,css,bash,react,nextjs,tailwind,nodejs,express,sklearn,docker,linux,git,githubactions,vscode&perline=9&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts,js,py,java,html,css,bash,react,nextjs,tailwind,nodejs,express,sklearn,docker,linux,git,githubactions,vscode&perline=9&theme=dark" alt="Tech Stack Icons" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Jupyter-0D162B?style=flat-square&logo=jupyter&logoColor=FB923C" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/NumPy-0D162B?style=flat-square&logo=numpy&logoColor=38BDF8" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-0D162B?style=flat-square&logo=pandas&logoColor=A855F7" alt="Pandas" />
+  <img src="https://img.shields.io/badge/CloudSim-0D162B?style=flat-square&logo=icloud&logoColor=22D3EE" alt="CloudSim" />
+  <img src="https://img.shields.io/badge/gRPC-0D162B?style=flat-square&logo=googlecloud&logoColor=34D399" alt="gRPC" />
+</p>
+
+---
+
+### `// 04` Engineering Telemetry
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
+    <img src="./assets/telemetry-dark.svg" width="100%" alt="Engineering Telemetry & Code Spectrum" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
+    <img src="./assets/activity-dark.svg" width="100%" alt="26-Week Contribution Waveform" />
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <sub><code>PLASMA // NEON BLUEPRINT</code> · Auto-generated daily via <a href="./.github/workflows/update-blueprint.yml">GitHub Actions</a> &amp; <a href="./scripts/generate_svgs.py">Python</a> · Open to internships, collaborations &amp; thoughtful builds.</sub>
+</p>

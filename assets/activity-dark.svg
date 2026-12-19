@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="260" viewBox="0 0 860 260" role="img" aria-label="PlasmaOneCode 26-Week Contribution Waveform">
+  <defs>
+    <clipPath id="wave-dark-clip">
+      <rect x="0.75" y="0.75" width="858.5" height="258.5" rx="14" ry="14"/>
+    </clipPath>
+    <linearGradient id="wave-dark-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060B16"/>
+      <stop offset="52%" stop-color="#0A1326"/>
+      <stop offset="100%" stop-color="#080E1E"/>
+    </linearGradient>
+    <linearGradient id="wave-dark-plasma" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="52%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="wave-dark-divider" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.75"/>
+      <stop offset="45%" stop-color="#1D3861" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1D3861" stop-opacity="0.15"/>
+    </linearGradient>
+    <radialGradient id="wave-dark-amb-cyan" cx="18%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="wave-dark-amb-violet" cx="88%" cy="82%" r="55%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="wave-dark-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 10 0 V 40 M 20 0 V 40 M 30 0 V 40 M 0 10 H 40 M 0 20 H 40 M 0 30 H 40"
+            fill="none" stroke="#0F1E3A" stroke-width="0.6" opacity="0.65"/>
+      <path d="M 40 0 H 0 V 40"
+            fill="none" stroke="#172E54" stroke-width="0.9" opacity="0.7"/>
+      <path d="M -2.5 0 H 2.5 M 0 -2.5 V 2.5"
+            fill="none" stroke="#25497A" stroke-width="0.9" opacity="0.75"/>
+    </pattern>
+    <filter id="wave-dark-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="wave-dark-softglow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <defs>
+    <linearGradient id="wave-dark-area" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#A855F7" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#wave-dark-clip)">
+    <rect x="0" y="0" width="860" height="260" fill="url(#wave-dark-bg)"/>
+    <rect x="0" y="0" width="860" height="260" fill="url(#wave-dark-grid)"/>
+    <rect x="0" y="0" width="860" height="260" fill="url(#wave-dark-amb-cyan)"/>
+    <rect x="0" y="0" width="860" height="260" fill="url(#wave-dark-amb-violet)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="858.5" height="258.5" rx="14" ry="14"
+        fill="none" stroke="#1D3861" stroke-width="1.2"/>
+  <!-- Corner schematic registration brackets -->
+  <g fill="none" stroke="#22D3EE" stroke-width="1.8" stroke-linecap="round" opacity="0.9">
+    <path d="M 10 24 V 10 H 24"/>
+    <path d="M 836 10 H 850 V 24"/>
+    <path d="M 10 236 V 250 H 24"/>
+    <path d="M 836 250 H 850 V 236"/>
+  </g>
+
+  <!-- Top Schematic Metadata Header -->
+  <g font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4">
+    <text x="32" y="34" fill="#22D3EE" font-weight="700">SYS.03 // CONTRIBUTION WAVEFORM (26 WEEKS)</text>
+    <text x="828" y="34" text-anchor="end" fill="#64748B">100 SIGNAL PULSES · OSCILLOSCOPE VIEW</text>
+  </g>
+  <line x1="32" y1="45" x2="828" y2="45" stroke="url(#wave-dark-divider)" stroke-width="1"/>
+
+  <!-- Y-Axis Grid & Labels -->
+  <line x1="64" y1="178.0" x2="822" y2="178.0" stroke="#162B4E" stroke-width="1"/><text x="54" y="181.5" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">0</text><line x1="64" y1="126.0" x2="822" y2="126.0" stroke="#162B4E" stroke-width="1" stroke-dasharray="4 4"/><text x="54" y="129.5" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">8</text><line x1="64" y1="74.0" x2="822" y2="74.0" stroke="#162B4E" stroke-width="1" stroke-dasharray="4 4"/><text x="54" y="77.5" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">15</text>
+
+  <!-- Oscilloscope Area & Waveform Curve -->
+  <path d="M 64.0 150.3 C 74.9 150.3, 83.4 178.0, 94.3 178.0 C 105.2 178.0, 113.7 178.0, 124.6 178.0 C 135.6 178.0, 144.0 178.0, 155.0 178.0 C 165.9 178.0, 174.4 178.0, 185.3 178.0 C 196.2 178.0, 204.7 178.0, 215.6 178.0 C 226.5 178.0, 235.0 178.0, 245.9 178.0 C 256.8 178.0, 265.3 178.0, 276.2 178.0 C 287.2 178.0, 295.6 178.0, 306.6 178.0 C 317.5 178.0, 326.0 178.0, 336.9 178.0 C 347.8 178.0, 356.3 178.0, 367.2 178.0 C 378.1 178.0, 386.6 178.0, 397.5 178.0 C 408.4 178.0, 416.9 150.3, 427.8 150.3 C 438.8 150.3, 447.2 178.0, 458.2 178.0 C 469.1 178.0, 477.6 157.2, 488.5 150.3 C 499.4 143.3, 507.9 143.3, 518.8 143.3 C 529.7 143.3, 538.2 147.5, 549.1 150.3 C 560.0 153.0, 568.5 157.2, 579.4 157.2 C 590.4 157.2, 598.8 80.9, 609.8 80.9 C 620.7 80.9, 629.2 115.6, 640.1 115.6 C 651.0 115.6, 659.5 80.9, 670.4 80.9 C 681.3 80.9, 689.8 122.5, 700.7 122.5 C 711.6 122.5, 720.1 74.0, 731.0 74.0 C 742.0 74.0, 750.4 125.3, 761.4 143.3 C 772.3 161.4, 780.8 164.1, 791.7 164.1 C 802.6 164.1, 811.1 115.6, 822.0 115.6 L 822.0 178.0 L 64.0 178.0 Z" fill="url(#wave-dark-area)"/>
+  <path d="M 64.0 150.3 C 74.9 150.3, 83.4 178.0, 94.3 178.0 C 105.2 178.0, 113.7 178.0, 124.6 178.0 C 135.6 178.0, 144.0 178.0, 155.0 178.0 C 165.9 178.0, 174.4 178.0, 185.3 178.0 C 196.2 178.0, 204.7 178.0, 215.6 178.0 C 226.5 178.0, 235.0 178.0, 245.9 178.0 C 256.8 178.0, 265.3 178.0, 276.2 178.0 C 287.2 178.0, 295.6 178.0, 306.6 178.0 C 317.5 178.0, 326.0 178.0, 336.9 178.0 C 347.8 178.0, 356.3 178.0, 367.2 178.0 C 378.1 178.0, 386.6 178.0, 397.5 178.0 C 408.4 178.0, 416.9 150.3, 427.8 150.3 C 438.8 150.3, 447.2 178.0, 458.2 178.0 C 469.1 178.0, 477.6 157.2, 488.5 150.3 C 499.4 143.3, 507.9 143.3, 518.8 143.3 C 529.7 143.3, 538.2 147.5, 549.1 150.3 C 560.0 153.0, 568.5 157.2, 579.4 157.2 C 590.4 157.2, 598.8 80.9, 609.8 80.9 C 620.7 80.9, 629.2 115.6, 640.1 115.6 C 651.0 115.6, 659.5 80.9, 670.4 80.9 C 681.3 80.9, 689.8 122.5, 700.7 122.5 C 711.6 122.5, 720.1 74.0, 731.0 74.0 C 742.0 74.0, 750.4 125.3, 761.4 143.3 C 772.3 161.4, 780.8 164.1, 791.7 164.1 C 802.6 164.1, 811.1 115.6, 822.0 115.6" fill="none" stroke="url(#wave-dark-plasma)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" filter="url(#wave-dark-glow)"/>
+
+  <!-- Data Points & Peak Callout -->
+  <circle cx="64.0" cy="150.3" r="2.8" fill="#22D3EE" stroke="#0A1326" stroke-width="1"/><circle cx="427.8" cy="150.3" r="2.8" fill="#22D3EE" stroke="#0A1326" stroke-width="1"/><circle cx="488.5" cy="150.3" r="2.8" fill="#22D3EE" stroke="#0A1326" stroke-width="1"/><circle cx="518.8" cy="143.3" r="2.8" fill="#22D3EE" stroke="#0A1326" stroke-width="1"/><circle cx="549.1" cy="150.3" r="2.8" fill="#22D3EE" stroke="#0A1326" stroke-width="1"/><circle cx="579.4" cy="157.2" r="2.8" fill="#22D3EE" stroke="#0A1326" stroke-width="1"/><circle cx="609.8" cy="80.9" r="2.8" fill="#22D3EE" stroke="#0A1326" stroke-width="1"/><circle cx="640.1" cy="115.6" r="2.8" fill="#22D3EE" stroke="#0A1326" stroke-width="1"/><circle cx="670.4" cy="80.9" r="2.8" fill="#22D3EE" stroke="#0A1326" stroke-width="1"/><circle cx="700.7" cy="122.5" r="2.8" fill="#22D3EE" stroke="#0A1326" stroke-width="1"/><circle cx="761.4" cy="143.3" r="2.8" fill="#22D3EE" stroke="#0A1326" stroke-width="1"/><circle cx="791.7" cy="164.1" r="2.8" fill="#22D3EE" stroke="#0A1326" stroke-width="1"/><circle cx="822.0" cy="115.6" r="2.8" fill="#22D3EE" stroke="#0A1326" stroke-width="1"/>
+    <line x1="731.0" y1="74.0" x2="731.0" y2="178.0" stroke="#E879F9" stroke-width="1.1" stroke-dasharray="3 3" opacity="0.8"/>
+  <circle cx="731.0" cy="74.0" r="8" fill="#E879F9" opacity="0.22"/>
+  <circle cx="731.0" cy="74.0" r="4.2" fill="#E879F9" stroke="#0A1326" stroke-width="1.5" filter="url(#wave-dark-glow)"/>
+  <rect x="695.0" y="52.0" width="72" height="18" rx="4" fill="#0F1E38" stroke="#E879F9" stroke-width="1"/>
+  <text x="731.0" y="64.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" font-weight="700" fill="#F1F5F9">PEAK · 15</text>
+
+  <!-- Month Labels -->
+  <text x="64.0" y="195.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">JUN</text><text x="155.0" y="195.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">JUL</text><text x="245.9" y="195.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">AUG</text><text x="397.5" y="195.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">SEP</text><text x="518.8" y="195.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">OCT</text><text x="640.1" y="195.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">NOV</text><text x="791.7" y="195.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">DEC</text>
+
+  <!-- Bottom Pulse Strip & Summary Readout -->
+  <line x1="32" y1="205" x2="828" y2="205" stroke="#1B3358" stroke-width="1"/>
+  <rect x="32.0" y="216" width="12.0" height="12" rx="2.5" fill="#0891B2"/><rect x="47.5" y="216" width="12.0" height="12" rx="2.5" fill="#111E36"/><rect x="63.0" y="216" width="12.0" height="12" rx="2.5" fill="#111E36"/><rect x="78.5" y="216" width="12.0" height="12" rx="2.5" fill="#111E36"/><rect x="94.0" y="216" width="12.0" height="12" rx="2.5" fill="#111E36"/><rect x="109.5" y="216" width="12.0" height="12" rx="2.5" fill="#111E36"/><rect x="125.0" y="216" width="12.0" height="12" rx="2.5" fill="#111E36"/><rect x="140.5" y="216" width="12.0" height="12" rx="2.5" fill="#111E36"/><rect x="156.0" y="216" width="12.0" height="12" rx="2.5" fill="#111E36"/><rect x="171.5" y="216" width="12.0" height="12" rx="2.5" fill="#111E36"/><rect x="187.0" y="216" width="12.0" height="12" rx="2.5" fill="#111E36"/><rect x="202.5" y="216" width="12.0" height="12" rx="2.5" fill="#111E36"/><rect x="218.0" y="216" width="12.0" height="12" rx="2.5" fill="#0891B2"/><rect x="233.5" y="216" width="12.0" height="12" rx="2.5" fill="#111E36"/><rect x="249.0" y="216" width="12.0" height="12" rx="2.5" fill="#0891B2"/><rect x="264.5" y="216" width="12.0" height="12" rx="2.5" fill="#0891B2"/><rect x="280.0" y="216" width="12.0" height="12" rx="2.5" fill="#0891B2"/><rect x="295.5" y="216" width="12.0" height="12" rx="2.5" fill="#0E4B68"/><rect x="311.0" y="216" width="12.0" height="12" rx="2.5" fill="#C084FC"/><rect x="326.5" y="216" width="12.0" height="12" rx="2.5" fill="#22D3EE"/><rect x="342.0" y="216" width="12.0" height="12" rx="2.5" fill="#C084FC"/><rect x="357.5" y="216" width="12.0" height="12" rx="2.5" fill="#0891B2"/><rect x="373.0" y="216" width="12.0" height="12" rx="2.5" fill="#C084FC"/><rect x="388.5" y="216" width="12.0" height="12" rx="2.5" fill="#0891B2"/><rect x="404.0" y="216" width="12.0" height="12" rx="2.5" fill="#0E4B68"/><rect x="419.5" y="216" width="12.0" height="12" rx="2.5" fill="#22D3EE"/>
+  <text x="828" y="226" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#94A3B8">
+    ACTIVE WKS: <tspan fill="#F1F5F9" font-weight="700">14/26</tspan>
+    &#160;·&#160; PEAK WK: <tspan fill="#22D3EE" font-weight="700">15</tspan>
+    &#160;·&#160; MAX DAY: <tspan fill="#A855F7" font-weight="700">14</tspan>
+  </text>
+</svg>

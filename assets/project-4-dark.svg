@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="198" viewBox="0 0 422 198" role="img" aria-label="Featured Project QuantumML_Cybersecurity">
+  <defs>
+    <clipPath id="prj4-dark-clip">
+      <rect x="0.75" y="0.75" width="420.5" height="196.5" rx="14" ry="14"/>
+    </clipPath>
+    <linearGradient id="prj4-dark-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060B16"/>
+      <stop offset="52%" stop-color="#0A1326"/>
+      <stop offset="100%" stop-color="#080E1E"/>
+    </linearGradient>
+    <linearGradient id="prj4-dark-plasma" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="52%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="prj4-dark-divider" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.75"/>
+      <stop offset="45%" stop-color="#1D3861" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1D3861" stop-opacity="0.15"/>
+    </linearGradient>
+    <radialGradient id="prj4-dark-amb-cyan" cx="18%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="prj4-dark-amb-violet" cx="88%" cy="82%" r="55%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="prj4-dark-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 10 0 V 40 M 20 0 V 40 M 30 0 V 40 M 0 10 H 40 M 0 20 H 40 M 0 30 H 40"
+            fill="none" stroke="#0F1E3A" stroke-width="0.6" opacity="0.65"/>
+      <path d="M 40 0 H 0 V 40"
+            fill="none" stroke="#172E54" stroke-width="0.9" opacity="0.7"/>
+      <path d="M -2.5 0 H 2.5 M 0 -2.5 V 2.5"
+            fill="none" stroke="#25497A" stroke-width="0.9" opacity="0.75"/>
+    </pattern>
+    <filter id="prj4-dark-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="prj4-dark-softglow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g clip-path="url(#prj4-dark-clip)">
+    <rect x="0" y="0" width="422" height="198" fill="url(#prj4-dark-bg)"/>
+    <rect x="0" y="0" width="422" height="198" fill="url(#prj4-dark-grid)"/>
+    <rect x="0" y="0" width="422" height="198" fill="url(#prj4-dark-amb-cyan)"/>
+    <rect x="0" y="0" width="422" height="198" fill="url(#prj4-dark-amb-violet)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="420.5" height="196.5" rx="14" ry="14"
+        fill="none" stroke="#1D3861" stroke-width="1.2"/>
+  <!-- Corner schematic registration brackets -->
+  <g fill="none" stroke="#22D3EE" stroke-width="1.8" stroke-linecap="round" opacity="0.9">
+    <path d="M 8 18 V 8 H 18"/>
+    <path d="M 404 8 H 414 V 18"/>
+    <path d="M 8 180 V 190 H 18"/>
+    <path d="M 404 190 H 414 V 180"/>
+  </g>
+
+  <!-- Top Category Neon Accent Bar -->
+  <rect x="28" y="1" width="116" height="3" rx="1.5" fill="#E879F9" filter="url(#prj4-dark-glow)"/>
+
+  <!-- Schematic Header Row -->
+  <g font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" letter-spacing="1">
+    <text x="28" y="31" fill="#E879F9" font-weight="700">PRJ.04 // QUANTUM ML · SECURITY</text>
+    <text x="394" y="31" text-anchor="end" fill="#64748B">UPD · OCT 2026</text>
+  </g>
+  <line x1="28" y1="40" x2="394" y2="40" stroke="#1B3358" stroke-width="1"/>
+
+  <!-- Repository Title -->
+  <text x="28" y="66" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="800" fill="#F1F5F9" letter-spacing="-0.2">
+    QuantumML_Cybersecurity
+  </text>
+
+  <!-- Summary Lines -->
+  <text x="28" y="88.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" fill="#94A3B8">Experimental Quantum Machine Learning pipeline</text><text x="28" y="104.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" fill="#94A3B8">implemented in Jupyter Notebook and evaluated on</text><text x="28" y="121.0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.8" fill="#94A3B8">cybersecurity threat datasets.</text>
+
+  <!-- Tech Tag Pills -->
+  <rect x="28" y="132" width="66" height="21" rx="5" fill="#0F1E38" stroke="#1F3E6A" stroke-width="0.9"/><text x="60.8" y="145.8" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#E0F2FE">Jupyter</text><rect x="102" y="132" width="86" height="21" rx="5" fill="#0F1E38" stroke="#1F3E6A" stroke-width="0.9"/><text x="144.6" y="145.8" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#E0F2FE">Quantum ML</text><rect x="196" y="132" width="106" height="21" rx="5" fill="#0F1E38" stroke="#1F3E6A" stroke-width="0.9"/><text x="248.8" y="145.8" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#E0F2FE">Cybersecurity</text>
+
+  <!-- Footer Bar -->
+  <line x1="28" y1="163" x2="394" y2="163" stroke="#1B3358" stroke-width="0.9"/>
+  <circle cx="34" cy="179" r="4.2" fill="#FB923C"/>
+  <text x="45" y="183" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#94A3B8">Jupyter Notebook</text>
+  <text x="394" y="183" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" fill="#E879F9">OPEN REPO ↗</text>
+</svg>

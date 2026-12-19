@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="242" viewBox="0 0 860 242" role="img" aria-label="PlasmaOneCode Neon Blueprint Hero">
+  <style>
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinRev {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .orbit-cw { transform-origin: 724px 138px; animation: spinSlow 46s linear infinite; }
+    .orbit-ccw { transform-origin: 724px 138px; animation: spinRev 34s linear infinite; }
+  </style>
+  <defs>
+    <clipPath id="hero-light-clip">
+      <rect x="0.75" y="0.75" width="858.5" height="240.5" rx="14" ry="14"/>
+    </clipPath>
+    <linearGradient id="hero-light-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7FAFF"/>
+      <stop offset="52%" stop-color="#F0F6FF"/>
+      <stop offset="100%" stop-color="#EAF2FE"/>
+    </linearGradient>
+    <linearGradient id="hero-light-plasma" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="52%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="hero-light-divider" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.75"/>
+      <stop offset="45%" stop-color="#B8D0F2" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#B8D0F2" stop-opacity="0.15"/>
+    </linearGradient>
+    <radialGradient id="hero-light-amb-cyan" cx="18%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hero-light-amb-violet" cx="88%" cy="82%" r="55%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hero-light-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 10 0 V 40 M 20 0 V 40 M 30 0 V 40 M 0 10 H 40 M 0 20 H 40 M 0 30 H 40"
+            fill="none" stroke="#E5EFFD" stroke-width="0.6" opacity="0.65"/>
+      <path d="M 40 0 H 0 V 40"
+            fill="none" stroke="#CFE0FA" stroke-width="0.9" opacity="0.7"/>
+      <path d="M -2.5 0 H 2.5 M 0 -2.5 V 2.5"
+            fill="none" stroke="#A7C4EE" stroke-width="0.9" opacity="0.75"/>
+    </pattern>
+    <filter id="hero-light-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="hero-light-softglow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g clip-path="url(#hero-light-clip)">
+    <rect x="0" y="0" width="860" height="242" fill="url(#hero-light-bg)"/>
+    <rect x="0" y="0" width="860" height="242" fill="url(#hero-light-grid)"/>
+    <rect x="0" y="0" width="860" height="242" fill="url(#hero-light-amb-cyan)"/>
+    <rect x="0" y="0" width="860" height="242" fill="url(#hero-light-amb-violet)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="858.5" height="240.5" rx="14" ry="14"
+        fill="none" stroke="#B8D0F2" stroke-width="1.2"/>
+  <!-- Corner schematic registration brackets -->
+  <g fill="none" stroke="#0284C7" stroke-width="1.8" stroke-linecap="round" opacity="0.9">
+    <path d="M 10 24 V 10 H 24"/>
+    <path d="M 836 10 H 850 V 24"/>
+    <path d="M 10 218 V 232 H 24"/>
+    <path d="M 836 232 H 850 V 218"/>
+  </g>
+
+  <!-- Top Schematic Metadata Header -->
+  <g font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4">
+    <text x="32" y="34" fill="#0284C7" font-weight="700">SYS.01 // PLASMA.BLUEPRINT</text>
+    <text x="828" y="34" text-anchor="end" fill="#64748B">SEM-05 · REV 2026.12 · @PLASMAONECODE</text>
+  </g>
+  <line x1="32" y1="45" x2="828" y2="45" stroke="url(#hero-light-divider)" stroke-width="1"/>
+
+  <!-- Left Identity Column -->
+  <text x="32" y="92" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#0F172A" letter-spacing="-0.4">
+    Abiyyu Raihan Putra Wikanto
+  </text>
+  <rect x="32" y="102" width="236" height="3" rx="1.5" fill="url(#hero-light-plasma)" filter="url(#hero-light-glow)"/>
+
+  <text x="32" y="131" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="600" fill="#0284C7">
+    Full-Stack Web Developer &amp; Cloud/Algorithm Explorer
+  </text>
+  <text x="32" y="156" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#475569">
+    5th-semester student building web platforms, cloud solvers &amp; ML experiments.
+  </text>
+
+  <!-- Telemetry Pill Chips -->
+  <rect x="32" y="182" width="154" height="28" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/><circle cx="46" cy="196" r="4" fill="#059669" class="pulse"/><text x="57" y="200" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#0F172A" letter-spacing="0.5">BUILDING IN PUBLIC</text><rect x="196" y="182" width="134" height="28" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/><text x="263.0" y="200" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#475569" letter-spacing="0.5">LOC // SURABAYA, ID</text><rect x="340" y="182" width="132" height="28" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/><text x="406.0" y="200" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#475569" letter-spacing="0.5">REPOS // 17 PUB</text><rect x="482" y="182" width="122" height="28" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/><text x="543.0" y="200" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#475569" letter-spacing="0.5">STACK // 10 LANGS</text>
+
+  <!-- Right Plasma Core Schematic Emblem -->
+  <g>
+    <!-- Guide crosshairs -->
+    <line x1="642" y1="138" x2="806" y2="138" stroke="#CFE0FA" stroke-width="0.9" stroke-dasharray="3 4"/>
+    <line x1="724" y1="63" x2="724" y2="213" stroke="#CFE0FA" stroke-width="0.9" stroke-dasharray="3 4"/>
+
+    <!-- Outer static calibration ring & ticks -->
+    <circle cx="724" cy="138" r="65" fill="none" stroke="#B8D0F2" stroke-width="1"/>
+    <line x1="782.0" y1="138.0" x2="792.0" y2="138.0" stroke="#0284C7" stroke-width="1.4" opacity="0.85"/><line x1="783.9" y1="154.0" x2="789.7" y2="155.6" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="777.7" y1="169.0" x2="782.9" y2="172.0" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="765.0" y1="179.0" x2="772.1" y2="186.1" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="755.0" y1="191.7" x2="758.0" y2="196.9" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="740.0" y1="197.9" x2="741.6" y2="203.7" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="724.0" y1="196.0" x2="724.0" y2="206.0" stroke="#0284C7" stroke-width="1.4" opacity="0.85"/><line x1="708.0" y1="197.9" x2="706.4" y2="203.7" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="693.0" y1="191.7" x2="690.0" y2="196.9" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="683.0" y1="179.0" x2="675.9" y2="186.1" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="670.3" y1="169.0" x2="665.1" y2="172.0" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="664.1" y1="154.0" x2="658.3" y2="155.6" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="666.0" y1="138.0" x2="656.0" y2="138.0" stroke="#0284C7" stroke-width="1.4" opacity="0.85"/><line x1="664.1" y1="122.0" x2="658.3" y2="120.4" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="670.3" y1="107.0" x2="665.1" y2="104.0" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="683.0" y1="97.0" x2="675.9" y2="89.9" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="693.0" y1="84.3" x2="690.0" y2="79.1" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="708.0" y1="78.1" x2="706.4" y2="72.3" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="724.0" y1="80.0" x2="724.0" y2="70.0" stroke="#0284C7" stroke-width="1.4" opacity="0.85"/><line x1="740.0" y1="78.1" x2="741.6" y2="72.3" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="755.0" y1="84.3" x2="758.0" y2="79.1" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="765.0" y1="97.0" x2="772.1" y2="89.9" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="777.7" y1="107.0" x2="782.9" y2="104.0" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/><line x1="783.9" y1="122.0" x2="789.7" y2="120.4" stroke="#A7C4EE" stroke-width="0.9" opacity="0.85"/>
+
+    <!-- Rotating outer plasma orbital arc -->
+    <g class="orbit-cw">
+      <circle cx="724" cy="138" r="52" fill="none" stroke="#0284C7" stroke-width="1.6"
+              stroke-dasharray="42 22 12 22" opacity="0.85" filter="url(#hero-light-glow)"/>
+      <circle cx="776" cy="138" r="3.8" fill="#0284C7" filter="url(#hero-light-glow)"/>
+      <circle cx="698" cy="93" r="3.0" fill="#7C3AED" filter="url(#hero-light-glow)"/>
+    </g>
+
+    <!-- Counter-rotating inner technical ring -->
+    <g class="orbit-ccw">
+      <circle cx="724" cy="138" r="41" fill="none" stroke="#7C3AED" stroke-width="1.3"
+              stroke-dasharray="20 16 8 16" opacity="0.8"/>
+      <circle cx="724" cy="179" r="3.0" fill="#2563EB"/>
+    </g>
+
+    <!-- Central Plasma Core Hexagon -->
+    <polygon points="750.8,122.5 750.8,153.5 724.0,169.0 697.2,153.5 697.2,122.5 724.0,107.0" fill="#FFFFFF" stroke="url(#hero-light-plasma)" stroke-width="2" filter="url(#hero-light-glow)"/>
+    <polygon points="744.8,126.0 744.8,150.0 724.0,162.0 703.2,150.0 703.2,126.0 724.0,114.0" fill="none" stroke="#CBE0FA" stroke-width="0.9"/>
+
+    <!-- Stylized Plasma Wave + P1 Core Monogram -->
+    <path d="M 708 142 Q 716 124 724 138 T 740 134"
+          fill="none" stroke="url(#hero-light-plasma)" stroke-width="2.2" stroke-linecap="round" opacity="0.45"/>
+    <text x="724" y="144.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19"
+          font-weight="800" fill="#0F172A" letter-spacing="1.2">P1</text>
+
+    <!-- Compass / Degree annotations -->
+    <g font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#64748B" text-anchor="middle">
+      <text x="724" y="66">000°</text>
+      <text x="724" y="218">180°</text>
+      <text x="640" y="141">270°</text>
+      <text x="809" y="141">090°</text>
+    </g>
+  </g>
+</svg>

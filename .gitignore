@@ -1,0 +1,12 @@
+# Local reference captures & scratch files (keep public profile repo clean)
+*.html
+*_files/
+*.pdf
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,51 @@
+name: Update Plasma Blueprint SVGs
+
+on:
+  schedule:
+    # Runs daily at 17:00 UTC (00:00 WIB / Asia/Jakarta)
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_svgs.py"
+      - ".github/workflows/update-blueprint.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: plasma-blueprint-update
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    name: Render Dark & Light Blueprint SVGs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate Plasma Blueprint SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+        run: python scripts/generate_svgs.py --username "${{ github.repository_owner }}" --out-dir assets
+
+      - name: Commit updated assets if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          if git diff --cached --quiet; then
+            echo "No SVG changes detected."
+          else
+            git commit -m "chore(blueprint): auto-update profile SVGs"
+            git push
+          fi
