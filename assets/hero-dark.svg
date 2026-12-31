@@ -85,7 +85,7 @@
   <!-- Top Schematic Metadata Header -->
   <g font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4">
     <text x="32" y="34" fill="#22D3EE" font-weight="700">SYS.01 // PLASMA.BLUEPRINT</text>
-    <text x="828" y="34" text-anchor="end" fill="#64748B">SEM-05 · REV 2026.12 · @PLASMAONECODE</text>
+    <text x="828" y="34" text-anchor="end" fill="#64748B">SEM-05 · REV 2027.01 · @PLASMAONECODE</text>
   </g>
   <line x1="32" y1="45" x2="828" y2="45" stroke="url(#hero-dark-divider)" stroke-width="1"/>
 
